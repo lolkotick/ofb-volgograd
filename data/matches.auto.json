@@ -881,7 +881,7 @@
       "city": "Волгоград",
       "home": true,
       "status": "finished",
-      "score": "",
+      "score": "65:54",
       "source": "asb",
       "source_url": "https://asbasket.ru/game/1129894"
     },
@@ -895,8 +895,8 @@
       "venue": "ФОК Волгоград",
       "city": "Волгоград",
       "home": true,
-      "status": "upcoming",
-      "score": "",
+      "status": "finished",
+      "score": "38:64",
       "source": "mlbl",
       "source_url": "https://volgograd.ilovebasket.ru/games/1127531?apiUrl=https://reg.infobasket.su"
     },
@@ -910,8 +910,8 @@
       "venue": "ФОК Волгоград",
       "city": "Волгоград",
       "home": true,
-      "status": "upcoming",
-      "score": "",
+      "status": "finished",
+      "score": "65:59",
       "source": "mlbl",
       "source_url": "https://volgograd.ilovebasket.ru/games/1127567?apiUrl=https://reg.infobasket.su"
     },
