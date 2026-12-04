@@ -925,8 +925,8 @@
       "venue": "ФОК СШОР №2",
       "city": "Волгоград",
       "home": true,
-      "status": "upcoming",
-      "score": "",
+      "status": "finished",
+      "score": "62:87",
       "source": "asb",
       "source_url": "https://asbasket.ru/game/1129896"
     },
@@ -940,8 +940,8 @@
       "venue": "ФОК СШОР №2",
       "city": "Волгоград",
       "home": true,
-      "status": "upcoming",
-      "score": "",
+      "status": "finished",
+      "score": "48:55",
       "source": "asb",
       "source_url": "https://asbasket.ru/game/1129911"
     },
