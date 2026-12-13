@@ -1,6 +1,6 @@
 {
   "_комментарий": "Файл создаётся автоматически скриптом scripts/sync-vk-news.mjs. Руками не редактировать.",
-  "generatedAt": "2026-12-13T01:58:48.680Z",
+  "generatedAt": "2026-12-13T15:54:53.282Z",
   "source": "https://vk.com/vrooofb",
   "items": [
     {
@@ -31,6 +31,11 @@
           "url": "https://sun9-9.userapi.com/s/v1/ig2/LLBxArwB4jXXecUniSSmwYfH0xd2czHezeXkko62nsVmIyUCko4d9hUI_21wfYYh7a_2c478I-q99AlxrS2VXEBpqcw89w.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x426,720x480,1080x720,1280x853&from=bu&cs=1280x0",
           "width": 1280,
           "height": 853
+        },
+        {
+          "url": "https://sun9-6.userapi.com/s/v1/ig2/trFjfpYFlQXysSK-SaiaP4EPhCeMYdEEtOCF400JBmRtlq-d3JDjRZ9Xjuta_pbYYpE5Xk4azUyH4Wumv7Gf90PU.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x106,240x160,360x240,480x319,540x359,640x426,720x479,1080x719,1280x852,1440x958,2560x1704&from=bu&cs=2560x0",
+          "width": 2560,
+          "height": 1704
         },
         {
           "url": "https://sun9-39.userapi.com/s/v1/ig2/Aa-Vj7g8kA8wTE86SRqzBnxHgOt-Ih7Nkonu8qg-RHVXc7_Ebc1CPS4mCh-QjpymzyJRqfviR2B6o2Z64KaG-BfR.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x426,720x480,1080x720,1280x853&from=bu&cs=1280x0",
